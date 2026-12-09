@@ -11,8 +11,9 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
         <label>Username<input name="username" autoComplete="username" required /></label>
         <label>Password<input name="password" type="password" autoComplete="current-password" required /></label>
         <button type="submit">Sign in</button>
-        <p>vesron: 1.1.3 </p>
+        
       </form>
+      <p>vesron: 1.1.4 </p>
     </div>
   )
 }
