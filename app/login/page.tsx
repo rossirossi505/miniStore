@@ -13,7 +13,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
         <button type="submit">Sign in</button>
         
       </form>
-      <p>vesron: 1.1.5 error </p>
+      <p>vesron: 1.1.5 </p>
     </div>
   )
 }
